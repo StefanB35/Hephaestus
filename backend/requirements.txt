@@ -1,0 +1,11 @@
+# Version minimaliste sans dépendances Rust
+fastapi
+uvicorn
+ollama
+requests
+beautifulsoup4
+selenium
+python-dotenv
+pydantic
+pydantic-settings
+webdriver-manager
